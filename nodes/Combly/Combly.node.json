@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-combly.combly",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/commentexport/n8n-nodes-combly#authentication"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/commentexport/n8n-nodes-combly#readme"
+			}
+		]
+	}
+}

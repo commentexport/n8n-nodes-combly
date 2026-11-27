@@ -1,0 +1,30 @@
+{
+	"get_account": {
+		"method": "GET",
+		"path": "/v1/account"
+	},
+	"load_comments": {
+		"method": "POST",
+		"path": "/v1/comments/load"
+	},
+	"search_comments": {
+		"method": "GET",
+		"path": "/v1/comments"
+	},
+	"export_comments": {
+		"method": "GET",
+		"path": "/v1/comments/export"
+	},
+	"draw_giveaway": {
+		"method": "POST",
+		"path": "/v1/giveaways"
+	},
+	"list_giveaways": {
+		"method": "GET",
+		"path": "/v1/giveaways"
+	},
+	"get_giveaway": {
+		"method": "GET",
+		"path": "/v1/giveaways/:id"
+	}
+}
